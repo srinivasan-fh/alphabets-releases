@@ -70,9 +70,3 @@ Alphabets updates itself. It checks every 6 hours and installs only when you are
 ## Uninstall
 
 Quit Alphabets from its menu, then delete **Alphabets** from Applications.
-
-## Acknowledgements
-
-- [NVIDIA Parakeet](https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3): speech recognition model (CC BY 4.0)
-- [FluidAudio](https://github.com/FluidInference/FluidAudio): runs Parakeet on the Mac (Apache 2.0)
-- [Sparkle](https://sparkle-project.org): automatic updates (MIT)
