@@ -6,8 +6,6 @@
 ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-black)
 ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-M1%20or%20later-black)
 
-This repository hosts Alphabets downloads and its automatic update feed. It contains no source code.
-
 ---
 
 ## Install
