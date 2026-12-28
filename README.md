@@ -1,14 +1,25 @@
-# Alphabets
+<p align="center">
+  <img src="assets/icon.png" width="128" alt="Alphabets icon">
+</p>
 
-**Dictate anywhere on your Mac. Hold Fn, speak, release, and your words are typed where the cursor is.**
+<h1 align="center">Alphabets</h1>
 
-[![Latest release](https://img.shields.io/github/v/release/srinivasan-fh/alphabets-releases?label=latest&color=7c3aed)](https://github.com/srinivasan-fh/alphabets-releases/releases/latest)
-![macOS 14+](https://img.shields.io/badge/macOS-14%2B-black)
-![Apple silicon](https://img.shields.io/badge/Apple%20silicon-M1%20or%20later-black)
+<p align="center"><b>Dictate anywhere on your Mac.</b><br>Hold Fn, speak, release, and your words are typed where the cursor is.</p>
+
+<p align="center">
+  <a href="https://github.com/srinivasan-fh/alphabets-releases/releases/latest"><img src="https://img.shields.io/github/v/release/srinivasan-fh/alphabets-releases?label=latest&color=7c3aed&style=for-the-badge" alt="Latest release"></a>
+  <img src="https://img.shields.io/badge/macOS-14%2B-0a84ff?style=for-the-badge&logo=apple&logoColor=white" alt="macOS 14+">
+  <img src="https://img.shields.io/badge/Apple%20silicon-M1%2B-ff9f0a?style=for-the-badge" alt="Apple silicon">
+  <img src="https://img.shields.io/badge/updates-automatic-30d158?style=for-the-badge" alt="Automatic updates">
+</p>
+
+<p align="center">
+  <a href="https://github.com/srinivasan-fh/alphabets-releases/releases/latest/download/Alphabets.zip"><b>⬇️ Download Alphabets</b></a>
+</p>
 
 ---
 
-## Install
+## 📦 Install
 
 ### Option 1: Terminal (recommended)
 
@@ -32,7 +43,7 @@ Or run it from Terminal instead of steps 2 and 3:
 sh ~/Downloads/Alphabets/install.command
 ```
 
-## First-time setup
+## ⚙️ First-time setup
 
 1. Alphabets appears in the menu bar (top right).
 2. Allow **Microphone**, **Speech Recognition** and **Accessibility** when asked.
@@ -40,7 +51,7 @@ sh ~/Downloads/Alphabets/install.command
 
 If Fn does nothing, open **System Settings › Privacy & Security › Accessibility** and turn Alphabets off and on again.
 
-## Use
+## 🎙️ Use
 
 | Action | How |
 |---|---|
@@ -52,21 +63,21 @@ If Fn does nothing, open **System Settings › Privacy & Security › Accessibil
 
 The first time, Alphabets downloads its accurate speech engine (about 470 MB) in the background. You can dictate straight away; accuracy improves once it is ready.
 
-## Updates
+## 🔄 Updates
 
 Alphabets updates itself. It checks every 6 hours and installs only when you aren't dictating. To check now: menu bar icon › **Check for Updates…**
 
-## Privacy
+## 🔒 Privacy
 
 - Speech is recognised on your Mac. On macOS before 26, Apple's speech service may be used when on-device recognition isn't available for your language.
 - The optional AI rewrite uses Apple Intelligence on your Mac, or Claude if you choose it (then the text is sent to Anthropic).
 
-## Requirements
+## 💻 Requirements
 
 - Mac with Apple silicon (M1 or later)
 - macOS 14 or later; macOS 26 recommended for the accurate speech engine
 - About 1 GB of free disk space
 
-## Uninstall
+## 🗑️ Uninstall
 
 Quit Alphabets from its menu, then delete **Alphabets** from Applications.
