@@ -61,6 +61,7 @@ If Fn does nothing, open **System Settings › Privacy & Security › Accessibil
 | Live Typing | Menu bar icon › **Live Typing** (on/off) |
 | Notes, Stats, Meeting notes | Menu bar icon |
 | Names and work terms | Menu bar icon › **Vocabulary…** |
+| Noise Filter (on by default) | Menu bar icon › **Noise Filter** |
 | Fix a problem | Menu bar icon › **Voice Doctor…** › **Save Diagnostics** |
 
 ## 🚀 Advanced Engine (optional)
@@ -70,7 +71,11 @@ Alphabets works straight after install with Apple's speech engine. For more accu
 - **Download it:** say **Download** when Alphabets offers it after install, or choose menu bar icon › **Download Advanced Engine…** at any time.
 - **While it downloads:** keep dictating with Apple's engine. A green wave in the dictation bar shows the progress, then green stripes while it loads.
 - **When ready:** it is used automatically and the menu item disappears.
-- **macOS 26 or later** is required.
+- Works on **macOS 14 or later**.
+
+## 🎧 Noise Filter
+
+Clears fan, AC and hum noise from your mic (about a fifth fewer mistakes in testing) and doesn't change clean speech. It works only on the mic: music or calls in your speakers or headset stay at full volume and quality. Turn it off from the menu bar icon › **Noise Filter** if people talking right next to you get typed.
 
 ## ⌨️ Live Typing
 
@@ -81,6 +86,7 @@ Watch your words appear in any app **while you speak**, not after you release Fn
 - **Pauses:** stop for a moment and the last word is typed straight away.
 - **Numbers written properly:** "five hundred and twenty dollars" → **$520**, "three thirty pm" → **3:30 PM**, "two point five gigabytes" → **2.5 GB**. Everyday words like "one of the team" stay as words.
 - **Release:** only the last words are added, about 0.3 s after you let go.
+- **Safe:** if you switch app, click or type while dictating, typing stops and the dictation goes to the clipboard (paste with ⌘V). It never types into password fields.
 
 Turn it on from the menu bar icon › **Live Typing**. It works with Apple's engine, and becomes far more accurate with the Advanced Engine.
 
@@ -100,7 +106,7 @@ Alphabets updates itself. It checks every 6 hours and installs only when you are
 ## 💻 Requirements
 
 - Mac with Apple silicon (M1 or later)
-- macOS 14 or later; macOS 26 for the Advanced Engine
+- macOS 14 or later
 - About 2 GB of free disk space with the Advanced Engine
 
 ## 🗑️ Uninstall
