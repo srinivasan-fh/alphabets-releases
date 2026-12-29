@@ -67,17 +67,27 @@ The first time, Alphabets downloads its accurate speech engine (about 470 MB) in
 
 Alphabets updates itself. It checks every 6 hours and installs only when you aren't dictating. To check now: menu bar icon › **Check for Updates…**
 
-## 🔒 Privacy
+## 🔒 Privacy & Security
 
-- Speech is recognised on your Mac. On macOS before 26, Apple's speech service may be used when on-device recognition isn't available for your language.
-- The optional AI rewrite uses Apple Intelligence on your Mac, or Claude if you choose it (then the text is sent to Anthropic).
+- Speech is recognised on your Mac; audio is never uploaded or saved. On macOS before 26, Apple's speech service may be used when on-device recognition isn't available for your language.
+- The optional AI rewrite runs on your Mac (Apple Intelligence, Ollama), or sends the text to the provider you choose (Claude, OpenAI, Gemini, Grok).
+- Code-signed with Hardened Runtime; updates are signature-checked. Not notarized by Apple, so approve it once with **Open Anyway**.
+- Meeting transcription records other people: get their consent where the law requires it.
+
+**Please read [SECURITY.md](SECURITY.md) before installing:** permissions, data handling, open-source components, known vulnerabilities and disclaimer. Licences: [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
 
 ## 💻 Requirements
 
 - Mac with Apple silicon (M1 or later)
 - macOS 14 or later; macOS 26 recommended for the accurate speech engine
-- About 1 GB of free disk space
+- About 2 GB of free disk space (speech models download on first use)
 
 ## 🗑️ Uninstall
 
-Quit Alphabets from its menu, then delete **Alphabets** from Applications.
+Quit Alphabets from its menu, then delete **Alphabets** from Applications. To remove its data and speech models too:
+
+```sh
+rm -rf ~/Library/Application\ Support/voice-function ~/Library/Logs/voice-function
+cd ~/Library/Application\ Support/FluidAudio/Models && rm -rf parakeet-tdt-0.6b-v3 nemotron-streaming silero-vad
+defaults delete dev.local.voice-function
+```
