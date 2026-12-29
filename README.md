@@ -11,6 +11,7 @@
   <img src="https://img.shields.io/badge/macOS-14%2B-0a84ff?style=for-the-badge&logo=apple&logoColor=white" alt="macOS 14+">
   <img src="https://img.shields.io/badge/Apple%20silicon-M1%2B-ff9f0a?style=for-the-badge" alt="Apple silicon">
   <img src="https://img.shields.io/badge/updates-automatic-30d158?style=for-the-badge" alt="Automatic updates">
+  <img src="https://img.shields.io/github/downloads/srinivasan-fh/alphabets-releases/latest/Alphabets.zip?label=downloads&color=ec4899&style=for-the-badge&logo=github" alt="Downloads">
 </p>
 
 <p align="center">
