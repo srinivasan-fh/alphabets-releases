@@ -2,7 +2,7 @@
 
 Please read this before installing Alphabets. It explains what the app can access, where your words go, how it is built and updated, and what it does not promise.
 
-_Last reviewed: 29 December 2026, for Alphabets 1.19._
+_Last reviewed: 29 December 2026, for Alphabets 1.22._
 
 ## What Alphabets can access, and why
 
