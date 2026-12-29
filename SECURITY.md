@@ -2,7 +2,7 @@
 
 Please read this before installing Alphabets. It explains what the app can access, where your words go, how it is built and updated, and what it does not promise.
 
-_Last reviewed: 29 December 2026, for Alphabets 1.16._
+_Last reviewed: 29 December 2026, for Alphabets 1.19._
 
 ## What Alphabets can access, and why
 
@@ -30,13 +30,14 @@ Alphabets does not record keystrokes. It watches only its own dictation key and 
   - Your previous clipboard is put back afterwards.
 - **Diagnostics** (Voice Doctor › Save Diagnostics) create a zip on your Desktop with logs and Mac details. Nothing is sent anywhere unless you share the zip yourself.
 
-## Downloads on first use
+## Downloads
 
-Speech models are downloaded once from Hugging Face over HTTPS and stored in `~/Library/Application Support/FluidAudio/Models/`:
+These are downloaded from Hugging Face over HTTPS and stored in `~/Library/Application Support/FluidAudio/Models/`:
 
-- NVIDIA Parakeet TDT 0.6B v3 (about 470 MB)
-- NVIDIA Nemotron Streaming 0.6B (about 600 MB, only when Live Typing is on)
-- Silero VAD (about 1 MB)
+- **Always:** Silero VAD (about 1 MB).
+- **Only if you choose Download Advanced Engine:**
+  - NVIDIA Parakeet TDT 0.6B v3 (about 470 MB)
+  - NVIDIA Nemotron Streaming 0.6B (about 600 MB)
 
 ## How the app is built and updated
 

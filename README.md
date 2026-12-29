@@ -62,19 +62,26 @@ If Fn does nothing, open **System Settings › Privacy & Security › Accessibil
 | Names and work terms | Menu bar icon › **Vocabulary…** |
 | Fix a problem | Menu bar icon › **Voice Doctor…** › **Save Diagnostics** |
 
-The first time, Alphabets downloads its accurate speech engine (about 470 MB) in the background. You can dictate straight away; accuracy improves once it is ready.
+## 🚀 Advanced Engine (optional)
+
+Alphabets works straight after install with Apple's speech engine. For more accurate dictation and Live Typing, download the **Advanced Engine**: NVIDIA's speech models, about 1.1 GB, running on your Mac.
+
+- **Download it:** say **Download** when Alphabets offers it after install, or choose menu bar icon › **Download Advanced Engine…** at any time.
+- **While it downloads:** keep dictating with Apple's engine. A green wave in the dictation bar shows the progress, then green stripes while it loads.
+- **When ready:** it is used automatically and the menu item disappears.
+- **macOS 26 or later** is required.
 
 ## ⌨️ Live Typing
 
 Watch your words appear in any app **while you speak**, not after you release Fn.
 
 - **Smooth:** words are added one after another and never jump or rewrite themselves.
-- **Accurate:** uses NVIDIA's streaming speech engine on your Mac (about 1.5% wrong words in testing).
+- **Accurate:** with the Advanced Engine, uses NVIDIA's streaming speech model on your Mac (about 1.5% wrong words in testing).
 - **Pauses:** stop for a moment and the last word is typed straight away.
 - **Numbers written properly:** "five hundred and twenty dollars" → **$520**, "three thirty pm" → **3:30 PM**, "two point five gigabytes" → **2.5 GB**. Everyday words like "one of the team" stay as words.
 - **Release:** only the last words are added, about 0.3 s after you let go.
 
-Turn it on from the menu bar icon › **Live Typing**. The first time, it downloads its engine (about 600 MB) with a green progress wave in the dictation bar; until it is ready, Apple's engine is used.
+Turn it on from the menu bar icon › **Live Typing**. It works with Apple's engine, and becomes far more accurate with the Advanced Engine.
 
 ## 🔄 Updates
 
@@ -92,8 +99,8 @@ Alphabets updates itself. It checks every 6 hours and installs only when you are
 ## 💻 Requirements
 
 - Mac with Apple silicon (M1 or later)
-- macOS 14 or later; macOS 26 recommended for the accurate speech engine
-- About 2 GB of free disk space (speech models download on first use)
+- macOS 14 or later; macOS 26 for the Advanced Engine
+- About 2 GB of free disk space with the Advanced Engine
 
 ## 🗑️ Uninstall
 
