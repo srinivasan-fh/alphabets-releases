@@ -57,11 +57,24 @@ If Fn does nothing, open **System Settings › Privacy & Security › Accessibil
 |---|---|
 | Dictate | Hold **Fn**, speak, release |
 | Hands-free | Double-tap **Fn**; tap again to stop |
+| Live Typing | Menu bar icon › **Live Typing** (on/off) |
 | Notes, Stats, Meeting notes | Menu bar icon |
 | Names and work terms | Menu bar icon › **Vocabulary…** |
 | Fix a problem | Menu bar icon › **Voice Doctor…** › **Save Diagnostics** |
 
 The first time, Alphabets downloads its accurate speech engine (about 470 MB) in the background. You can dictate straight away; accuracy improves once it is ready.
+
+## ⌨️ Live Typing
+
+Watch your words appear in any app **while you speak**, not after you release Fn.
+
+- **Smooth:** words are added one after another and never jump or rewrite themselves.
+- **Accurate:** uses NVIDIA's streaming speech engine on your Mac (about 1.5% wrong words in testing).
+- **Pauses:** stop for a moment and the last word is typed straight away.
+- **Numbers written properly:** "five hundred and twenty dollars" → **$520**, "three thirty pm" → **3:30 PM**, "two point five gigabytes" → **2.5 GB**. Everyday words like "one of the team" stay as words.
+- **Release:** only the last words are added, about 0.3 s after you let go.
+
+Turn it on from the menu bar icon › **Live Typing**. The first time, it downloads its engine (about 600 MB) with a green progress wave in the dictation bar; until it is ready, Apple's engine is used.
 
 ## 🔄 Updates
 
