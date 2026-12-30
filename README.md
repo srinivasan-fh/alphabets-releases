@@ -59,7 +59,8 @@ If Fn does nothing, open **System Settings › Privacy & Security › Accessibil
 | Dictate | Hold **Fn**, speak, release |
 | Hands-free | Double-tap **Fn**; tap again to stop |
 | Live Typing | Menu bar icon › **Live Typing** (on/off) |
-| Notes, Stats, Meeting notes | Menu bar icon |
+| Notes (with Stats), Meeting notes | Menu bar icon |
+| Storytelling (write books, poems, stories) | Menu bar icon › **Storytelling** |
 | Names and work terms | Menu bar icon › **Vocabulary…** |
 | Noise Filter (on by default) | Menu bar icon › **Noise Filter** |
 | Fix a problem | Menu bar icon › **Voice Doctor…** › **Save Diagnostics** |
@@ -76,6 +77,16 @@ Alphabets works straight after install with Apple's speech engine. For more accu
 ## 🎧 Noise Filter
 
 Clears fan, AC and hum noise from your mic (about a fifth fewer mistakes in testing) and doesn't change clean speech. It works only on the mic: music or calls in your speakers or headset stay at full volume and quality. Turn it off from the menu bar icon › **Noise Filter** if people talking right next to you get typed.
+
+## ✍️ Storytelling
+
+A built-in writer for books, poems, stories, screenplays, news reports, legal documents and letters. Hold Fn and speak: your words go straight onto the page.
+
+- **Templates:** Book, Poem, Story, Screenplay, News Report, Legal Document, Letter, Blank.
+- **Rich editing:** styles (title, heading, quote, verse…), fonts, colours, highlight, alignment, lists, line spacing, pictures, find and spell check.
+- **Books:** add chapters with one click; the outline jumps to any chapter. Word count and reading time.
+- **Export:** Word (.docx), PDF, RTF or plain text, or print.
+- Documents save automatically on your Mac.
 
 ## ⌨️ Live Typing
 
