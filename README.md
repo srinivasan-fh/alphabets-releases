@@ -87,7 +87,14 @@ Write books, poems, stories, resumes, letters, reports, contracts, invoices and 
 - **Books, page by page:** start on the cover, then use **+ Add Page** for copyright, contents, chapters, conclusion, appendix, index, back cover… Each part lands in the right place on its own page.
 - **Real pages:** paper-white A4/Letter pages on screen. PDF and print match page for page.
 - **Rich editing:** styles, fonts, colours, highlight, alignment, lists, line spacing, pictures, find and spell check. Word count and reading time.
-- **Export:** Word (.docx), PDF, RTF or plain text, or print.
+- **8 app families:** each kind of document looks and works like its own app.
+  - Writer, Script, Poetry, Legal, Finance, Business, Medical, Academic.
+  - Each has its own paper, font and colour, plus tools in the sidebar: word goals, scene list, syllable count, numbered clauses, live invoice totals, action items, section checklist, citations.
+- **Edit by voice:** "select the second paragraph, third line", "make the first paragraph centred", "bold and italic", "make the title bigger", "delete the third paragraph", "undo that", "scratch that", "new section", "new scene".
+- **Fill in the blanks:** Tab or "next" jumps to the next [placeholder].
+- **AI helpers:** rewrite a selection ("make it formal"), compare 3 versions, turn a brain dump into summary, tasks and draft, or copy the header from your last document.
+- **Speak first:** on the start screen, say what you need and matching templates are suggested.
+- **Export:** Word (.docx), PDF, RTF, Markdown or plain text, or print. A quick check warns about blanks and personal details first.
 - Documents save automatically on your Mac.
 
 ## ⌨️ Live Typing
