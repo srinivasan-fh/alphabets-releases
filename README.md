@@ -60,7 +60,7 @@ If Fn does nothing, open **System Settings › Privacy & Security › Accessibil
 | Hands-free | Double-tap **Fn**; tap again to stop |
 | Live Typing | Menu bar icon › **Live Typing** (on/off) |
 | Notes (with Stats), Meeting notes | Menu bar icon |
-| Storytelling (write books, poems, stories) | Menu bar icon › **Storytelling** |
+| Apps (write books, resumes, letters, reports…) | Menu bar icon › **Apps** |
 | Names and work terms | Menu bar icon › **Vocabulary…** |
 | Noise Filter (on by default) | Menu bar icon › **Noise Filter** |
 | Fix a problem | Menu bar icon › **Voice Doctor…** › **Save Diagnostics** |
@@ -78,13 +78,15 @@ Alphabets works straight after install with Apple's speech engine. For more accu
 
 Clears fan, AC and hum noise from your mic (about a fifth fewer mistakes in testing) and doesn't change clean speech. It works only on the mic: music or calls in your speakers or headset stay at full volume and quality. Turn it off from the menu bar icon › **Noise Filter** if people talking right next to you get typed.
 
-## ✍️ Storytelling
+## ✍️ Apps: a built-in writer
 
-A built-in writer for books, poems, stories, screenplays, news reports, legal documents and letters. Hold Fn and speak: your words go straight onto the page.
+Write books, poems, stories, resumes, letters, reports, contracts, invoices and more. Hold Fn and speak: your words go straight onto the page, and stay out of Notes.
 
-- **Templates:** Book, Poem, Story, Screenplay, News Report, Legal Document, Letter, Blank.
-- **Rich editing:** styles (title, heading, quote, verse…), fonts, colours, highlight, alignment, lists, line spacing, pictures, find and spell check.
-- **Books:** add chapters with one click; the outline jumps to any chapter. Word count and reading time.
+- **200+ templates** in 19 categories (careers, academic, business, legal, finance, marketing, tech, medical, creative…), with search.
+- **Favourites:** star any template. The start screen shows your favourites and most-used templates first.
+- **Books, page by page:** start on the cover, then use **+ Add Page** for copyright, contents, chapters, conclusion, appendix, index, back cover… Each part lands in the right place on its own page.
+- **Real pages:** paper-white A4/Letter pages on screen. PDF and print match page for page.
+- **Rich editing:** styles, fonts, colours, highlight, alignment, lists, line spacing, pictures, find and spell check. Word count and reading time.
 - **Export:** Word (.docx), PDF, RTF or plain text, or print.
 - Documents save automatically on your Mac.
 
