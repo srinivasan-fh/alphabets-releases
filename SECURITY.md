@@ -2,7 +2,7 @@
 
 Please read this before installing Alphabets. It explains what the app can access, where your words go, how it is built and updated, and what it does not promise.
 
-_Last reviewed: 29 December 2026, for Alphabets 1.24._
+_Last reviewed: 30 December 2026, for Alphabets 1.25._
 
 ## What Alphabets can access, and why
 
@@ -10,7 +10,7 @@ _Last reviewed: 29 December 2026, for Alphabets 1.24._
 |---|---|
 | Microphone | To hear you while you hold the dictation key. The mic is used only while you dictate, and stays warm for 8 seconds afterwards so the next dictation starts instantly. |
 | Speech Recognition | To turn your voice into text with Apple's speech engine. |
-| Accessibility | To notice the dictation key and to type or paste the text into the app you are using. |
+| Accessibility | To notice the dictation key, to type or paste the text into the app you are using, to check a paste landed, and to read names on screen for better recognition. In Chrome-based browsers it turns on the browser's accessibility mode so web text boxes (and password boxes) can be seen. |
 | Screen & System Audio Recording (optional) | Only for meeting transcription, to hear the other people on a call. |
 
 Alphabets does not record keystrokes. It watches only its own dictation key and Option + Enter.
@@ -21,8 +21,9 @@ Alphabets does not record keystrokes. It watches only its own dictation key and 
 - **macOS before 26:** Apple's older speech engine may send audio to Apple when on-device recognition isn't available for your language.
 - **AI rewrite is optional and off by default.**
   - **Built-in** (Apple Intelligence) and **Ollama** run on your Mac.
-  - **Claude, OpenAI, Gemini or Grok** send the dictated text to that company, under its own terms and privacy policy.
+  - **Claude, OpenAI, Gemini or Grok** send the dictated text to that company, under its own terms and privacy policy, plus up to 60 names and terms read from the window you are dictating into (to fix misheard names). IDs, codes and key-like strings are left out.
   - API keys are stored in your macOS Keychain.
+- **Text dictated into a password field is never saved** to history, and is kept off other devices and out of clipboard managers.
 - **Notes and history are saved only on your Mac,** in `~/Library/Application Support/voice-function/`. They are not encrypted beyond your Mac's own protection (FileVault).
 - **Logs** (`~/Library/Logs/voice-function/`) record timings and errors, not what you said.
 - **The clipboard is used only for a moment to paste.**
